@@ -1,0 +1,1 @@
+This part of the documentation is split into two parts: 1. Joyent's code style and tooling. 2. Joyent's implementation of the code
