@@ -1,0 +1,1 @@
+This part of the documentation is split into two parts: 1. Joyent's animation, tooling and UX flows. 2. Joyent's behavioural flows.
