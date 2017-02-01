@@ -1,4 +1,9 @@
-Present: @ajones5876
+## Present from Joyent: @misterbisson
+## Present from Make Us Proud / YLD: @AnthonyMann, @antonasdeduchovas, @luisklefsjo, @alex-windett, @juditgreskovits, @ajones5876, @hanalodhi
 
-## Collection of Product Narratives so far:
+## 1.) New team member Hana! @hanalodhi
+
+## 2.) Collection of Product Narratives so far:
 * Allow people to configure services through the manifest file (https://github.com/yldio/joyent-portal/issues/167): https://marvelapp.com/project/1697795/
+
+## 3.) 
