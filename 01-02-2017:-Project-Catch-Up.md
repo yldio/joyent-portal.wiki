@@ -1,5 +1,5 @@
-## Present from Joyent: @misterbisson
-## Present from Make Us Proud / YLD: @AnthonyMann, @antonasdeduchovas, @luisklefsjo, @alex-windett, @juditgreskovits, @ajones5876, @hanalodhi
+### Present from Joyent: @misterbisson
+### Present from Make Us Proud / YLD: @AnthonyMann, @antonasdeduchovas, @luisklefsjo, @alex-windett, @juditgreskovits, @ajones5876, @hanalodhi
 
 ## 1.) New team member Hana! @hanalodhi
 
