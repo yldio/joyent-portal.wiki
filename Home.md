@@ -1,3 +1,4 @@
+https://p6.zdassets.com/hc/settings_assets/150338/200244868/aLLNFxDSjixwI4gvAdIGUg-joyent_logo2.png
 Welcome to the joyent-portal wiki!
 
 This wiki is created to guide open source contributors through the best ways to get involved with the Joyent project. 
