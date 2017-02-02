@@ -12,6 +12,6 @@ If you want to get stuck in, please see our active projects [here](https://githu
 
 For meetings go [here] (https://github.com/yldio/joyent-portal/wiki/Meetings)
 
-For user testing go here
+For user testing go [here] (https://github.com/yldio/joyent-portal/wiki/User-Testing)
 
 For a list of prototypes go [here] (https://github.com/yldio/joyent-portal/wiki/Prototypes)
