@@ -1,0 +1,1 @@
+Learn about available container monitoring capabilities (thresholds, trends, alerts etc): https://docs.google.com/a/make-us-proud.com/document/d/1M_lDFzTZSZ-dnP2Z3a8EnoC77qwGZI9zI-ScmEoEibs/edit?usp=sharing
