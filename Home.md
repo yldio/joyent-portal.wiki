@@ -10,7 +10,8 @@ If you want to get stuck in, please see our active projects [here](https://githu
 * For User Experience (UX) designers go [here](https://github.com/yldio/joyent-portal/wiki/2.-User-Experience-(UX)-Design)
 * For coders go [here](https://github.com/yldio/joyent-portal/wiki/3.-Coding-Implementation)
 
-For general research: [here] 
+For general research: [here] (https://github.com/yldio/joyent-portal/wiki/Research)
+
 For meetings go [here] (https://github.com/yldio/joyent-portal/wiki/Meetings)
 
 For user testing go [here] (https://github.com/yldio/joyent-portal/wiki/User-Testing)
