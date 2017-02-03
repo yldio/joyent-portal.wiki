@@ -10,7 +10,7 @@
 
 ## [10.11.2016: Explore how different environments fit into the application structure Dev, Staging, Prod etc](https://github.com/yldio/joyent-portal/wiki/10.11.16:-Explore-how-different-environments-fit-into-the-application-structure-(Dev,-Staging,-Prod-etc))
 
-## [27.10.2016: 27.10.16: Abstracts and Quick Actions] (https://github.com/yldio/joyent-portal/wiki/27.10.16:-Abstracts-and-Quick-Actions)
+## [27.10.2016: Abstracts and Quick Actions] (https://github.com/yldio/joyent-portal/wiki/27.10.16:-Abstracts-and-Quick-Actions)
 
 ## [21.10.2016: Exploring teams in Role Base Action Control (RBAC)] (https://github.com/yldio/joyent-portal/wiki/21.10.16:-Adding-teams-to-Role-Back-Action-Control-(RBAC))
 
