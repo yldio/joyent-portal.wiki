@@ -4,6 +4,8 @@
 
 * Managing tabs - https://marvelapp.com/4jgd2he
 
+* Creating a new project - https://marvelapp.com/1h8gbd3
+
 * Allow people to configure services through the manifest file [#167] (https://github.com/yldio/joyent-portal/issues/167): https://marvelapp.com/project/1697795/
 
 * Allow people to add services [#169] (https://github.com/yldio/joyent-portal/issues/169): https://marvelapp.com/ej9b136/screen/24489183
