@@ -1,4 +1,4 @@
-## [08.02.17: Projec Catch Up with @misterbisson] (https://github.com/yldio/joyent-portal/wiki/07.02.16:-Project-Catch-Up-with-@misterbisson)
+## [08.02.17: Project Catch Up with @misterbisson] (https://github.com/yldio/joyent-portal/wiki/08.02.17:-Project-Catch-Up-with-@misterbisson
 
 ## [07.02.2017: Project Roadmap] (https://github.com/yldio/joyent-portal/wiki/07.02.16:-Project-Roadmap)
 
