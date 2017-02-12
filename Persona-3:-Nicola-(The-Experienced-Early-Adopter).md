@@ -1,8 +1,6 @@
 **Persona3_Dev/CTO_Nicola**
 
-1. 1
-
-2. **Nicola**** - The Experienced Early Adopter**
+**Nicola**** - The Experienced Early Adopter**
 
 Experience: 			Very senior / CTO
 
