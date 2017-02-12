@@ -8,8 +8,6 @@ Experience: 			Very senior / CTO
 
 Specialisation:		Fullstack, DevOps
 
-cid:CDB3558E-7C01-4335-A5D7-79335995B666@Home
-
 An early adopter of anything and everything sort of type,  who is looking to the future of cloud and container services with genuine excitement. 
 
 Has worked  with VMware (Dell),  AWS, Google Cloud Platform and everything else under the sun. 
