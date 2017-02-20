@@ -1,6 +1,8 @@
 # We document our meetings with Google Docs, to access our public folder go [here.](https://drive.google.com/open?id=0B1oWObk56wa5N1VzZjhZWWpDTTQ)
 
 
+***
+
 
 
 
