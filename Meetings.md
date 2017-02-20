@@ -1,3 +1,9 @@
+# We document our meetings with Google Docs, to access our public folder go [here.](https://drive.google.com/open?id=0B1oWObk56wa5N1VzZjhZWWpDTTQ)
+
+
+
+
+
 ## [08.02.17: Project Catch Up with @misterbisson] (https://github.com/yldio/joyent-portal/wiki/08.02.17:-Project-Catch-Up-with-@misterbisson)
 
 ## [07.02.2017: Project Roadmap] (https://github.com/yldio/joyent-portal/wiki/07.02.16:-Project-Roadmap)
